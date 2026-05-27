@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\cnltwed\\baitapbuoi2bai1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7F94D6C-2773-408B-BD7E-353FA2130DD4}|baitapbuoi2bai1\\baitapbuoi2bai1.csproj|d:\\cnltwed\\baitapbuoi2bai1\\baitapbuoi2bai1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7F94D6C-2773-408B-BD7E-353FA2130DD4}|baitapbuoi2bai1\\baitapbuoi2bai1.csproj|solutionrelative:baitapbuoi2bai1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7F94D6C-2773-408B-BD7E-353FA2130DD4}|baitapbuoi2bai1\\baitapbuoi2bai1.csproj|d:\\cnltwed\\baitapbuoi2bai1\\baitapbuoi2bai1\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7F94D6C-2773-408B-BD7E-353FA2130DD4}|baitapbuoi2bai1\\baitapbuoi2bai1.csproj|solutionrelative:baitapbuoi2bai1\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\cnltwed\\baitapbuoi2bai1\\baitapbuoi2bai1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "baitapbuoi2bai1\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\cnltwed\\baitapbuoi2bai1\\baitapbuoi2bai1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "baitapbuoi2bai1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:23:29.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController1.cs",
+              "DocumentMoniker": "D:\\cnltwed\\baitapbuoi2bai1\\baitapbuoi2bai1\\Controllers\\HomeController1.cs",
+              "RelativeDocumentMoniker": "baitapbuoi2bai1\\Controllers\\HomeController1.cs",
+              "ToolTip": "D:\\cnltwed\\baitapbuoi2bai1\\baitapbuoi2bai1\\Controllers\\HomeController1.cs",
+              "RelativeToolTip": "baitapbuoi2bai1\\Controllers\\HomeController1.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:17:44.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
